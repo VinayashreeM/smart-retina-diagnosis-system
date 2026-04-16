@@ -1,0 +1,24 @@
+{
+  "en": {
+    "settings": "Settings",
+    "manage": "Manage your account and application preferences",
+    "language": "Language",
+    "notifications": "Notifications",
+    "email": "Email Notifications",
+    "sms": "SMS Notifications",
+    "deployment": "Deployment Mode",
+    "delete": "Delete All My Data",
+    "save": "Save Changes"
+  },
+  "kn": {
+    "settings": "ಸೆಟ್ಟಿಂಗ್ಸ್",
+    "manage": "ನಿಮ್ಮ ಖಾತೆ ಮತ್ತು ಅಪ್ಲಿಕೇಶನ್ ಆಯ್ಕೆಗಳು",
+    "language": "ಭಾಷೆ",
+    "notifications": "ಅಧಿಸೂಚನೆಗಳು",
+    "email": "ಇಮೇಲ್ ಅಧಿಸೂಚನೆಗಳು",
+    "sms": "SMS ಅಧಿಸೂಚನೆಗಳು",
+    "deployment": "ಡಿಪ್ಲಾಯ್ ಮೋಡ್",
+    "delete": "ಎಲ್ಲಾ ಡೇಟಾವನ್ನು ಅಳಿಸಿ",
+    "save": "ಬದಲಾವಣೆಗಳನ್ನು ಉಳಿಸಿ"
+  }
+}
